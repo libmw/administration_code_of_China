@@ -1,0 +1,24 @@
+{
+  "name": "china-area-code",
+  "version": "1.0.0",
+  "description": "省市区3级结构的中国行政区划代码",
+  "main": "index.js",
+  "scripts": {
+    "transform": "node index.js",
+    "generate-sql": "node generate_mysql.js",
+    "build": "npm run transform && npm run generate-sql"
+  },
+  "keywords": [
+    "china",
+    "area-code",
+    "administrative-division",
+    "区划代码",
+    "行政区划"
+  ],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.2",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
